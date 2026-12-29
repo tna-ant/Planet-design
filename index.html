@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Planet Design</title>
+<title>Planet Design 朴岚设计</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="media/icon/952373679_1194159909679540_4178982287183673860_n.png">
 <style>
 :root{--bg:#e6e3dd;--ink:#1c1b19;--mute:#6d6a63;--line:#c9c5bc;--pill:#1c1b19;--pilltxt:#f3f1ec;--shadow:rgba(20,18,12,.38);
   --w:min(84vw,400px);--peek:160px;
@@ -345,7 +346,7 @@ var loopHomeFn=null;
 var applyLang=function(){T=I18N[lang];document.documentElement.lang=lang==="zh"?"zh-CN":"en";
   $("#nAbout").textContent=T.about;$("#nProj").textContent=T.proj;$("#nLang").textContent=T.lang;
   $("#nLang").setAttribute("aria-label",lang==="zh"?"Switch to English":"切换到中文");
-  document.title=lang==="zh"?SITE+" · 设计":SITE;
+  document.title="Planet Design 朴岚设计";
   $("#home").setAttribute("aria-label",SITE);
   document.querySelectorAll(".card").forEach(b=>b.setAttribute("aria-label",lang==="zh"?albums[b.dataset.i].d:albums[b.dataset.i].t));
   renderAbout();renderProjects();
